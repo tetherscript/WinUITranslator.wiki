@@ -1,6 +1,4 @@
-# Hints
-
-Let's say we are translating for a photography-related app.  When we send a string like `'Aperture'` to a Translation Function, do we mean aperture as in photography, or aperture as in an opening of some kind, like a window?  We need to give the function a **hint** to get the best translation results. 
+Let's say we are translating for a photography-related app.  When we send a string like `'Aperture'` to a Translation Function, do we mean aperture as in a camera lens, or aperture as in an opening of some kind, like a window?  We need to give the function a **hint** to get the best translation results. 
 
 With human translators, we might have included context in the `.resw` comments. But in this Translator app, we'll use the following **hint tokens**:
 
@@ -25,10 +23,23 @@ To handle this, use the following hint tokens:
 - **`@@`** - A normal, generic translation, but where we want the translation to be of similar or shorter length.
 - **`!!`** - A translation with extra context, but where we want the translation to be of similar or shorter length.
 
-## How to Create Prompts with These Hints?
+Here are the hints for the OpenAI API Translation Function, as used in the sample apps.
 
-- Enter the prompt corresponding to the hint token in the **Hints tab**.
-- These hints will then be accessible in the Translation Function.
-
-Here are the hints for the OpenAI API.
+```
+  {
+    "Key": "@",
+    "Value": "You are a professional language translator.  Translate the following text from American English (en-US) to ({0})."
+  },
+  {
+    "Key": "@@",
+    "Value": "You are a professional language translator.  Translate the following text from American English (en-US) to ({0}).  Aim to keep the translated text the same length or shorter, but prioritize accuracy and clarity if a slight increase in length is unavoidable."
+  },
+  {
+    "Key": "!",
+    "Value": "You are a professional language translator. These translations are for a photography website, so use terminology and style suitable for photographers and their audience. Translate the following text from American English (en-US) to ({0})."
+  },
+  {
+    "Key": "!!",
+    "Value": "You are a professional language translator. These translations are for a photography website, so use terminology and style suitable for photographers and their audience.  Translate the following text from American English (en-US) to ({0}).  Aim to keep the translated text the same length or shorter, but prioritize accuracy and clarity if a slight increase in length is unavoidable."
+  }```
 
