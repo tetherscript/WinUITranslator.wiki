@@ -23,7 +23,9 @@ To handle this, use the following hint tokens:
 - **`@@`** - A normal, generic translation, but where we want the translation to be of similar or shorter length.
 - **`!!`** - A translation with extra context, but where we want the translation to be of similar or shorter length.
 
-Here are the hints for the OpenAI API Translation Function, as used in the sample apps.  You can edit these as needed.
+Here are the hints for the OpenAI API Translation Function, as used in the sample apps.  You can edit these as needed.  Note that we say 'photography website' instead 'photography app' because the language model would have been train on a lot of photography websites and would pick up the photography-related language.  It has probably seen very few photo-related apps, or screenshots of those apps, for training, and would likely be less accurate.
+
+```\Translator\TTF_OpenAI_1.json```
 
 ```
   {
@@ -42,4 +44,42 @@ Here are the hints for the OpenAI API Translation Function, as used in the sampl
     "Key": "!!",
     "Value": "You are a professional language translator. These translations are for a photography website, so use terminology and style suitable for photographers and their audience.  Translate the following text from American English (en-US) to ({0}).  Aim to keep the translated text the same length or shorter, but prioritize accuracy and clarity if a slight increase in length is unavoidable."
   }```
+
+
+```
+Here's some .xaml elements from the sample app.  You can see the hint token usage.
+
+        <StackPanel
+            Grid.Row="0"
+            Orientation="Horizontal"
+            HorizontalAlignment="Stretch"
+            Margin="20 20 20 20"
+            Spacing="15">
+            <Button
+                x:Uid="Close_btn"
+                Content="@Close">
+            </Button>
+            <CheckBox
+                x:Uid="Lock_cb"
+                Content="@@Lock" />
+            <RadioButtons
+                Header="@Zoom"
+                x:Uid="Zoom_rbs">
+                <RadioButton
+                    x:Uid="Zoom100_rb"
+                    Content="@100%" />
+                <RadioButton
+                    x:Uid="Zoom200_rb"
+                    Content="@200%" />
+            </RadioButtons>
+            <ToggleButton
+                x:Uid="Browser_tgbtn"
+                Content="!Image Browser" />
+            <ToggleSwitch
+                x:Uid="Connect_ts"
+                Header="@Connection"
+                OffContent="@Disconnected"
+                OnContent="@Connected"
+                IsOn="True" />
+        </StackPanel>```
 
