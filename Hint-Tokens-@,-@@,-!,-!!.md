@@ -23,7 +23,7 @@ To handle this, use the following hint tokens:
 - **`@@`** - A normal, generic translation, but where we want the translation to be of similar or shorter length.
 - **`!!`** - A translation with extra context, but where we want the translation to be of similar or shorter length.
 
-Here are the hints for the OpenAI API Translation Function, as used in the sample apps.
+Here are the hints for the OpenAI API Translation Function, as used in the sample apps.  You can edit these as needed.
 
 ```
   {
