@@ -28,6 +28,7 @@ Let's scan the included ```Sample-Packaged``` app project for anything that is t
 
 <img alt="image" src="https://github.com/user-attachments/assets/2ea0392d-a169-41c8-b372-4ce67285a43b" />
 
+<br/>
 
 And then we translate the scan results with OpenAI from en-US to ar-SA, de-DE, and fr-FR.
 
