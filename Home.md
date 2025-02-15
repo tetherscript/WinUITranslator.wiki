@@ -20,14 +20,15 @@
 <br/>
 
 > [!NOTE]
-> You use the Translator app to translate your target app.  Here it is using OpenAI to scan and translate the included ```Sample-Packaged``` app from en-US to ar-SA, de-DE, and fr-FR.
+> You use the Translator app to translate your target app.
+
+First we scan  the included ```Sample-Packaged``` app project for anything that is translateable.
 
 <img alt="image" src="https://github.com/user-attachments/assets/e6f7da10-e9c4-4dc5-8a5f-78633f5ddfc5" />
 
-And now we translate the scan results.
+And then we translate the scan results with OpenAI from en-US to ar-SA, de-DE, and fr-FR.
 
 <img alt="image" src="https://github.com/user-attachments/assets/1950b908-baef-4fc0-8c1e-2b4b045a3dd3" />
-
 
 <br/><br/>
 # Why Does this Exist?
