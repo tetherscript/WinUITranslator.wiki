@@ -6,16 +6,17 @@
 > - Requires Visual Studio 2022 with .Net 8 and WinAppSDK 1.6
 
 - This Visual Studio 2022 solution contains a Translator app that translates your WinAppSDK WinUI project to the languages of your choice.  It will scan your project, create the necessary translations, and update your Resource.resw files.
-- An OpenAI API translation function is included.  You can translate an app for under $5 USD.
-- You don't need an OpenAI API account to try the target, scan and translate functions using the sample apps as the target.  It will just retrieve the already-translated cached translations.  It'll give you a good idea of what it does. 
+- OpenAI profiles are included.  You can translate an app for under $5 USD.
+- Local translation profiles are included with the free LM Studio, with support for deepseek-r1-distill-llama-8b, llama-3.2-1b-instruct and LMS_SO-meta-llama-3.1-8b-instruct.  You can copy and tweak these profiles for other models.
 - You can also code your own profiles to call whatever translation service you want, including local and free models!
-- Run the included sample apps.  They have already been translated from en-US to de-DE, fr-FR and ar-SA.  You can modify these and re-translate them to see how it works.
-- Explore the included static class TLocalized and updated Resource.resw files.
-- You only need to include the TLocalized static class in your project.  It allows dynamic text translations, like for a 'Loading {0}, please wait...' status message.  It also allows the retrieval of non-translated resources, such as icon files, colors etc.
-- Your deployables do not require any third party packages or libraries.  All the Translator-required code is contained in the included ```TLocalized.cs``` which is very simple, short and reviewable.  In fact, if you don't use any dynamic translations, you don't even need to include that.
+- You can scan and translate the sample apps without an OpenAI account or local LLM setup.  It will just retrieve the already-translated cached translations.  It'll give you a good idea of how it all works.
+- Run the included sample apps.  They have already been translated from en-US to de-DE, fr-FR and ar-SA.  You can modify these and re-translate them to see how it works.  These sample apps show you how to translate and test packaged and unpackaged apps.
+- Explore the included static class Localized and updated Resource.resw files.
+- You only need to include the Localized static class in your project.  It allows dynamic text translations, like for a 'Loading {0}, please wait...' status message.  It also allows the retrieval of non-translated resources, such as icon files, colors etc.
+- Your deployable do not require any third party packages or libraries.  All the Translator-required code is contained in the included ```TLocalized.cs``` which is very simple, short and reviewable.  In fact, if you don't use any dynamic translations, you don't even need to include that.
 - Trimming is supported.
-- You don't need to edit the .resw files.  Ever.
-- All translation changes are diff-able.
+- It is version-control-friendly, and your translation changes are diff-able.
+- You don't need to edit the .resew files.  Ever.
 <br/>
 
 > [!NOTE]
@@ -25,7 +26,7 @@
 
 <br/><br/>
 # Why Does this Exist?
-I needed to translate several WinAppSDK Winui apps.  I tried some Nuget package tools, but realized that I really don't understand how the resources/translation/localization thing works.  I figured if I made my own tool that can meet the requirements listed below, I would understand.  I posted this as a public repository to share it, and see what ideas/insights other devs may have.  Now that AI is everywhere, I set out to use AI to do the translations, and it works really well.
+I needed to translate several WinAppSDK Winui apps.  I tried some Nuget package tools, but realized that I really don't understand how the resources/translation/localization thing works, and I did not like having to manually edit .resw files.  I figured if I made my own tool that can meet the requirements listed below, I would understand.  I posted this as a public repository to share it, and see what ideas/insights other devs may have.  Now that AI is everywhere, I set out to use AI to do the translations, and it works really well.
 
 This has greatly improved my dev-translate-test workflow.
 
