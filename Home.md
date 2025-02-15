@@ -20,9 +20,9 @@
 <br/>
 
 > [!NOTE]
-> You use the Translator app to translate your target app.  Here it is using OpenAI to translate the included ```Sample-Packaged``` app from en-US to ar-SA, de-DE, and fr-FR.
+> You use the Translator app to translate your target app.  Here it is using OpenAI to scan and translate the included ```Sample-Packaged``` app from en-US to ar-SA, de-DE, and fr-FR.
 
-![translate1](https://github.com/user-attachments/assets/505e5626-878d-497d-854b-b0d86151cc04)
+<img alt="image" src="https://github.com/user-attachments/assets/e6f7da10-e9c4-4dc5-8a5f-78633f5ddfc5" />
 
 <br/><br/>
 # Why Does this Exist?
@@ -62,7 +62,7 @@ This Translator app can do that. Even #8.
 
 1. Run the packaged or unpackaged sample app in VS2022.
 2. Run this Translator app in another instance of VS2022, or just run the deployed version from the start menu.
-3. The sample app is ready to convert. Target, scan, and translate, then run the sample app to see the changes.  Since it has already been translated, all the translations will be retrieved from the ```\translator\cache.json``` and it will not attempt to connect to the OpenAI API, so you don't and OpenAI API account to try it.  See the screenshot above to see what it looks like when it retrieved responses from the OpenAI API.
+3. The sample app is ready to convert. Target, scan, and translate, then run the sample app to see the changes.  Since it has already been translated, all the translations will be retrieved from the ```\translator\CacheEx.json``` and it will not attempt to connect to the OpenAI API, so you don't and OpenAI API account to try it.  See the screenshot above to see what it looks like when it retrieved responses from the OpenAI API.
 
 
 ## Ideal Real-World Usage
