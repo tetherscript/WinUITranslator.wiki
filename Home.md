@@ -24,7 +24,7 @@
 
 First we scan  the included ```Sample-Packaged``` app project for anything that is translateable.
 
-<img alt="image" src="https://github.com/user-attachments/assets/e6f7da10-e9c4-4dc5-8a5f-78633f5ddfc5" />
+<img alt="image" src="https://github.com/user-attachments/assets/7ee0df91-b97f-4022-b60e-db67645f8869" />
 
 And then we translate the scan results with OpenAI from en-US to ar-SA, de-DE, and fr-FR.
 
