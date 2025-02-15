@@ -24,6 +24,11 @@
 
 <img alt="image" src="https://github.com/user-attachments/assets/e6f7da10-e9c4-4dc5-8a5f-78633f5ddfc5" />
 
+And now we translate the scan results.
+
+<img alt="image" src="https://github.com/user-attachments/assets/1950b908-baef-4fc0-8c1e-2b4b045a3dd3" />
+
+
 <br/><br/>
 # Why Does this Exist?
 I needed to translate several WinAppSDK Winui apps.  I tried some Nuget package tools, but realized that I really don't understand how the resources/translation/localization thing works, and I did not like having to manually edit .resw files.  I figured if I made my own tool that can meet the requirements listed below, I would understand.  I posted this as a public repository to share it, and see what ideas/insights other devs may have.  Now that AI is everywhere, I set out to use AI to do the translations, and it works really well.
