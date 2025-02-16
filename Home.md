@@ -2,9 +2,6 @@
 ### Translate your WinappSDK WinUI Apps using OpenAI, a local model or any other method you can dream up.
 <br/>
 
-> [!TIP]
-> View the Wiki for the full documentation.
-
 > [!IMPORTANT]
 > - Requires Visual Studio 2022 with .Net 8 and WinAppSDK 1.6
 
