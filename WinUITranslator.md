@@ -1,4 +1,3 @@
-# WinUITranslator
 ### Translate your WinappSDK WinUI Apps using the OpenAI API, a local model or any other method you can dream up.
 <br/>
 
